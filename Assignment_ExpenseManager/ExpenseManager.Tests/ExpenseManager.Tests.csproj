@@ -1,0 +1,40 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" Version="6.0.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" Version="8.0.18" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.8.0" />
+    <PackageReference Include="xunit" Version="2.5.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.5.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Assignment_ExpenseManager\Assignment_ExpenseManager.csproj">
+		<CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+	</ProjectReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+	
+	<ItemGroup>
+  <None Update="xunit.runner.json">
+    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+  </None>
+</ItemGroup>
+	
+<Target Name="CopyDepsJson" AfterTargets="Build">
+    <Copy SourceFiles="..\Assignment_ExpenseManager\bin\Debug\net8.0\Assignment_ExpenseManager.deps.json" DestinationFiles="$(OutputPath)testhost.deps.json" SkipUnchangedFiles="true" />
+  </Target>
+
+</Project>

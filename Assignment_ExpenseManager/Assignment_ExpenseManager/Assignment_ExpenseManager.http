@@ -1,0 +1,6 @@
+@Assignment_ExpenseManager_HostAddress = http://localhost:5239
+
+GET {{Assignment_ExpenseManager_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

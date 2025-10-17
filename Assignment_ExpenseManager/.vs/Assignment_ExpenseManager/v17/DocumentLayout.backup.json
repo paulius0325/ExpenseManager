@@ -1,0 +1,438 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|c:\\users\\pc\\source\\expense manager\\assignment_expensemanager\\assignment_expensemanager\\controllers\\expensescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|solutionrelative:assignment_expensemanager\\controllers\\expensescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\source\\Expense Manager\\expense-manager-frontend\\src\\ExpenseForm.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|c:\\users\\pc\\source\\expense manager\\assignment_expensemanager\\assignment_expensemanager\\repositories\\inmemory\\inmemoryexpenserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|solutionrelative:assignment_expensemanager\\repositories\\inmemory\\inmemoryexpenserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|c:\\users\\pc\\source\\expense manager\\assignment_expensemanager\\assignment_expensemanager\\services\\taxcalculators\\traveltaxcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|solutionrelative:assignment_expensemanager\\services\\taxcalculators\\traveltaxcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|c:\\users\\pc\\source\\expense manager\\assignment_expensemanager\\assignment_expensemanager\\repositories\\interfaces\\iexpenserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|solutionrelative:assignment_expensemanager\\repositories\\interfaces\\iexpenserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|c:\\users\\pc\\source\\expense manager\\assignment_expensemanager\\assignment_expensemanager\\validators\\expensedatevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|solutionrelative:assignment_expensemanager\\validators\\expensedatevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|c:\\users\\pc\\source\\expense manager\\assignment_expensemanager\\assignment_expensemanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|solutionrelative:assignment_expensemanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|c:\\users\\pc\\source\\expense manager\\assignment_expensemanager\\assignment_expensemanager\\middleware\\unhandledexceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|solutionrelative:assignment_expensemanager\\middleware\\unhandledexceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|c:\\users\\pc\\source\\expense manager\\assignment_expensemanager\\assignment_expensemanager\\dtos\\createexpensedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|solutionrelative:assignment_expensemanager\\dtos\\createexpensedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|c:\\users\\pc\\source\\expense manager\\assignment_expensemanager\\assignment_expensemanager\\services\\expenseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|solutionrelative:assignment_expensemanager\\services\\expenseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|c:\\users\\pc\\source\\expense manager\\assignment_expensemanager\\assignment_expensemanager\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|solutionrelative:assignment_expensemanager\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|c:\\users\\pc\\source\\expense manager\\assignment_expensemanager\\assignment_expensemanager\\services\\taxcalculators\\mealstaxcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|solutionrelative:assignment_expensemanager\\services\\taxcalculators\\mealstaxcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\source\\Expense Manager\\expense-manager-frontend\\src\\ExpenseList.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|c:\\users\\pc\\source\\expense manager\\assignment_expensemanager\\assignment_expensemanager\\services\\taxcalculators\\itaxcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|solutionrelative:assignment_expensemanager\\services\\taxcalculators\\itaxcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7087DF3-EC34-4532-9335-F752808A7446}|ExpenseManager.Tests\\ExpenseManager.Tests.csproj|c:\\users\\pc\\source\\expense manager\\assignment_expensemanager\\expensemanager.tests\\integrationtests\\expensescontrollerintegrationtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7087DF3-EC34-4532-9335-F752808A7446}|ExpenseManager.Tests\\ExpenseManager.Tests.csproj|solutionrelative:expensemanager.tests\\integrationtests\\expensescontrollerintegrationtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7087DF3-EC34-4532-9335-F752808A7446}|ExpenseManager.Tests\\ExpenseManager.Tests.csproj|c:\\users\\pc\\source\\expense manager\\assignment_expensemanager\\expensemanager.tests\\testsdtos\\testexpensedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7087DF3-EC34-4532-9335-F752808A7446}|ExpenseManager.Tests\\ExpenseManager.Tests.csproj|solutionrelative:expensemanager.tests\\testsdtos\\testexpensedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7087DF3-EC34-4532-9335-F752808A7446}|ExpenseManager.Tests\\ExpenseManager.Tests.csproj|c:\\users\\pc\\source\\expense manager\\assignment_expensemanager\\expensemanager.tests\\unittests\\mealstaxcalculatortest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7087DF3-EC34-4532-9335-F752808A7446}|ExpenseManager.Tests\\ExpenseManager.Tests.csproj|solutionrelative:expensemanager.tests\\unittests\\mealstaxcalculatortest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|c:\\users\\pc\\source\\expense manager\\assignment_expensemanager\\assignment_expensemanager\\models\\expensecategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|solutionrelative:assignment_expensemanager\\models\\expensecategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|c:\\users\\pc\\source\\expense manager\\assignment_expensemanager\\assignment_expensemanager\\services\\taxcalculators\\suppliestaxcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|solutionrelative:assignment_expensemanager\\services\\taxcalculators\\suppliestaxcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|c:\\users\\pc\\source\\expense manager\\assignment_expensemanager\\assignment_expensemanager\\services\\taxcalculators\\othertaxcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|solutionrelative:assignment_expensemanager\\services\\taxcalculators\\othertaxcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7087DF3-EC34-4532-9335-F752808A7446}|ExpenseManager.Tests\\ExpenseManager.Tests.csproj|c:\\users\\pc\\source\\expense manager\\assignment_expensemanager\\expensemanager.tests\\unittests\\traveltaxcalculatortest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7087DF3-EC34-4532-9335-F752808A7446}|ExpenseManager.Tests\\ExpenseManager.Tests.csproj|solutionrelative:expensemanager.tests\\unittests\\traveltaxcalculatortest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7087DF3-EC34-4532-9335-F752808A7446}|ExpenseManager.Tests\\ExpenseManager.Tests.csproj|c:\\users\\pc\\source\\expense manager\\assignment_expensemanager\\expensemanager.tests\\unittests\\othertaxcalculatortest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7087DF3-EC34-4532-9335-F752808A7446}|ExpenseManager.Tests\\ExpenseManager.Tests.csproj|solutionrelative:expensemanager.tests\\unittests\\othertaxcalculatortest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|c:\\users\\pc\\source\\expense manager\\assignment_expensemanager\\assignment_expensemanager\\services\\iexpenseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|solutionrelative:assignment_expensemanager\\services\\iexpenseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|c:\\users\\pc\\source\\expense manager\\assignment_expensemanager\\assignment_expensemanager\\models\\expense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDA41862-69F6-41D6-B8E1-36BA3E674240}|Assignment_ExpenseManager\\Assignment_ExpenseManager.csproj|solutionrelative:assignment_expensemanager\\models\\expense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\source\\Expense Manager\\expense-manager-frontend\\src\\App.test.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TravelTaxCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Services\\TaxCalculators\\TravelTaxCalculator.cs",
+              "RelativeDocumentMoniker": "Assignment_ExpenseManager\\Services\\TaxCalculators\\TravelTaxCalculator.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Services\\TaxCalculators\\TravelTaxCalculator.cs",
+              "RelativeToolTip": "Assignment_ExpenseManager\\Services\\TaxCalculators\\TravelTaxCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T15:44:22.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IExpenseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Repositories\\Interfaces\\IExpenseRepository.cs",
+              "RelativeDocumentMoniker": "Assignment_ExpenseManager\\Repositories\\Interfaces\\IExpenseRepository.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Repositories\\Interfaces\\IExpenseRepository.cs",
+              "RelativeToolTip": "Assignment_ExpenseManager\\Repositories\\Interfaces\\IExpenseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T15:43:19.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InMemoryExpenseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Repositories\\InMemory\\InMemoryExpenseRepository.cs",
+              "RelativeDocumentMoniker": "Assignment_ExpenseManager\\Repositories\\InMemory\\InMemoryExpenseRepository.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Repositories\\InMemory\\InMemoryExpenseRepository.cs",
+              "RelativeToolTip": "Assignment_ExpenseManager\\Repositories\\InMemory\\InMemoryExpenseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T15:42:56.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ExpenseForm.js",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\Expense Manager\\expense-manager-frontend\\src\\ExpenseForm.js",
+              "RelativeDocumentMoniker": "..\\expense-manager-frontend\\src\\ExpenseForm.js",
+              "ToolTip": "C:\\Users\\PC\\source\\Expense Manager\\expense-manager-frontend\\src\\ExpenseForm.js",
+              "RelativeToolTip": "..\\expense-manager-frontend\\src\\ExpenseForm.js",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-05T13:35:59.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ExpensesController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Controllers\\ExpensesController.cs",
+              "RelativeDocumentMoniker": "Assignment_ExpenseManager\\Controllers\\ExpensesController.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Controllers\\ExpensesController.cs",
+              "RelativeToolTip": "Assignment_ExpenseManager\\Controllers\\ExpensesController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwDkAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T15:41:07.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment_ExpenseManager\\Program.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Program.cs",
+              "RelativeToolTip": "Assignment_ExpenseManager\\Program.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAgwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T15:37:50.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UnhandledExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Middleware\\UnhandledExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "Assignment_ExpenseManager\\Middleware\\UnhandledExceptionMiddleware.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Middleware\\UnhandledExceptionMiddleware.cs",
+              "RelativeToolTip": "Assignment_ExpenseManager\\Middleware\\UnhandledExceptionMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T15:42:00.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ExpenseDateValidator.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Validators\\ExpenseDateValidator.cs",
+              "RelativeDocumentMoniker": "Assignment_ExpenseManager\\Validators\\ExpenseDateValidator.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Validators\\ExpenseDateValidator.cs",
+              "RelativeToolTip": "Assignment_ExpenseManager\\Validators\\ExpenseDateValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T15:44:55.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MealsTaxCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Services\\TaxCalculators\\MealsTaxCalculator.cs",
+              "RelativeDocumentMoniker": "Assignment_ExpenseManager\\Services\\TaxCalculators\\MealsTaxCalculator.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Services\\TaxCalculators\\MealsTaxCalculator.cs",
+              "RelativeToolTip": "Assignment_ExpenseManager\\Services\\TaxCalculators\\MealsTaxCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T15:43:49.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ITaxCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Services\\TaxCalculators\\ITaxCalculator.cs",
+              "RelativeDocumentMoniker": "Assignment_ExpenseManager\\Services\\TaxCalculators\\ITaxCalculator.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Services\\TaxCalculators\\ITaxCalculator.cs",
+              "RelativeToolTip": "Assignment_ExpenseManager\\Services\\TaxCalculators\\ITaxCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T15:43:31.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreateExpenseDto.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Dtos\\CreateExpenseDto.cs",
+              "RelativeDocumentMoniker": "Assignment_ExpenseManager\\Dtos\\CreateExpenseDto.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Dtos\\CreateExpenseDto.cs",
+              "RelativeToolTip": "Assignment_ExpenseManager\\Dtos\\CreateExpenseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T15:41:36.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ExpenseService.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Services\\ExpenseService.cs",
+              "RelativeDocumentMoniker": "Assignment_ExpenseManager\\Services\\ExpenseService.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Services\\ExpenseService.cs",
+              "RelativeToolTip": "Assignment_ExpenseManager\\Services\\ExpenseService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T15:44:31.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Assignment_ExpenseManager\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Assignment_ExpenseManager\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-26T17:58:11.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ExpenseList.js",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\Expense Manager\\expense-manager-frontend\\src\\ExpenseList.js",
+              "RelativeDocumentMoniker": "..\\expense-manager-frontend\\src\\ExpenseList.js",
+              "ToolTip": "C:\\Users\\PC\\source\\Expense Manager\\expense-manager-frontend\\src\\ExpenseList.js",
+              "RelativeToolTip": "..\\expense-manager-frontend\\src\\ExpenseList.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-05T13:36:02.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ExpensesControllerIntegrationTest.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\ExpenseManager.Tests\\IntegrationTests\\ExpensesControllerIntegrationTest.cs",
+              "RelativeDocumentMoniker": "ExpenseManager.Tests\\IntegrationTests\\ExpensesControllerIntegrationTest.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\ExpenseManager.Tests\\IntegrationTests\\ExpensesControllerIntegrationTest.cs",
+              "RelativeToolTip": "ExpenseManager.Tests\\IntegrationTests\\ExpensesControllerIntegrationTest.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAowBoAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T15:39:41.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TestExpenseDto.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\ExpenseManager.Tests\\TestsDtos\\TestExpenseDto.cs",
+              "RelativeDocumentMoniker": "ExpenseManager.Tests\\TestsDtos\\TestExpenseDto.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\ExpenseManager.Tests\\TestsDtos\\TestExpenseDto.cs",
+              "RelativeToolTip": "ExpenseManager.Tests\\TestsDtos\\TestExpenseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T15:39:40.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MealsTaxCalculatorTest.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\ExpenseManager.Tests\\UnitTests\\MealsTaxCalculatorTest.cs",
+              "RelativeDocumentMoniker": "ExpenseManager.Tests\\UnitTests\\MealsTaxCalculatorTest.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\ExpenseManager.Tests\\UnitTests\\MealsTaxCalculatorTest.cs",
+              "RelativeToolTip": "ExpenseManager.Tests\\UnitTests\\MealsTaxCalculatorTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T15:46:33.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ExpenseCategory.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Models\\ExpenseCategory.cs",
+              "RelativeDocumentMoniker": "Assignment_ExpenseManager\\Models\\ExpenseCategory.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Models\\ExpenseCategory.cs",
+              "RelativeToolTip": "Assignment_ExpenseManager\\Models\\ExpenseCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T15:42:41.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "OtherTaxCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Services\\TaxCalculators\\OtherTaxCalculator.cs",
+              "RelativeDocumentMoniker": "Assignment_ExpenseManager\\Services\\TaxCalculators\\OtherTaxCalculator.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Services\\TaxCalculators\\OtherTaxCalculator.cs",
+              "RelativeToolTip": "Assignment_ExpenseManager\\Services\\TaxCalculators\\OtherTaxCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T15:43:58.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SuppliesTaxCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Services\\TaxCalculators\\SuppliesTaxCalculator.cs",
+              "RelativeDocumentMoniker": "Assignment_ExpenseManager\\Services\\TaxCalculators\\SuppliesTaxCalculator.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Services\\TaxCalculators\\SuppliesTaxCalculator.cs",
+              "RelativeToolTip": "Assignment_ExpenseManager\\Services\\TaxCalculators\\SuppliesTaxCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T15:44:10.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IExpenseService.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Services\\IExpenseService.cs",
+              "RelativeDocumentMoniker": "Assignment_ExpenseManager\\Services\\IExpenseService.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Services\\IExpenseService.cs",
+              "RelativeToolTip": "Assignment_ExpenseManager\\Services\\IExpenseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T15:44:45.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TravelTaxCalculatorTest.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\ExpenseManager.Tests\\UnitTests\\TravelTaxCalculatorTest.cs",
+              "RelativeDocumentMoniker": "ExpenseManager.Tests\\UnitTests\\TravelTaxCalculatorTest.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\ExpenseManager.Tests\\UnitTests\\TravelTaxCalculatorTest.cs",
+              "RelativeToolTip": "ExpenseManager.Tests\\UnitTests\\TravelTaxCalculatorTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T15:46:56.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "App.test.js",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\Expense Manager\\expense-manager-frontend\\src\\App.test.js",
+              "RelativeDocumentMoniker": "..\\expense-manager-frontend\\src\\App.test.js",
+              "ToolTip": "C:\\Users\\PC\\source\\Expense Manager\\expense-manager-frontend\\src\\App.test.js",
+              "RelativeToolTip": "..\\expense-manager-frontend\\src\\App.test.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-05T13:35:55.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "OtherTaxCalculatorTest.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\ExpenseManager.Tests\\UnitTests\\OtherTaxCalculatorTest.cs",
+              "RelativeDocumentMoniker": "ExpenseManager.Tests\\UnitTests\\OtherTaxCalculatorTest.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\ExpenseManager.Tests\\UnitTests\\OtherTaxCalculatorTest.cs",
+              "RelativeToolTip": "ExpenseManager.Tests\\UnitTests\\OtherTaxCalculatorTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T15:46:46.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Expense.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Models\\Expense.cs",
+              "RelativeDocumentMoniker": "Assignment_ExpenseManager\\Models\\Expense.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\Expense Manager\\Assignment_ExpenseManager\\Assignment_ExpenseManager\\Models\\Expense.cs",
+              "RelativeToolTip": "Assignment_ExpenseManager\\Models\\Expense.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T15:42:12.944Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
